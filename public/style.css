@@ -1,59 +1,57 @@
 body {
-  margin: 0;
-  padding: 0;
-}
-.nav {
   display: flex;
-  height: 4.5rem;
-  box-shadow: 1px 5px 50px;
+  flex-direction: column;
+  height: 100vh;
 }
-.navlist {
-  margin: auto;
-  display: flex;
-  justify-content: space-evenly;
-  height: 4rem;
-  width: 50rem;
+.container {
+  flex: 1;
 }
-.logo {
-  margin-left: 1rem;
-  font-size: 2.5rem;
-  color: red;
+/* navbar */
+
+.navbar {
+  height: 5rem;
+  background-color: white;
 }
-.list {
+.fa-compass {
+  color: #fe424d;
+  font-size: 2rem;
+}
+.nav-link {
+  color: #222222 !important;
+}
+/* cards */
+.listing-card {
+  border: none !important;
+  margin-bottom: 2rem;
+}
+.card-img-top {
+  border-radius: 1rem !important;
+  width: 100% !important;
+  object-fit: cover !important;
+}
+.card-body {
+  padding: 0 !important;
+}
+.card-text {
+  font-weight: 400 !important;
+}
+.listing-link {
   text-decoration: none;
-  margin-top: 1.5rem;
-  font-weight: 900;
-  font-size: 1.5rem;
-  color: black;
 }
-.list:hover {
-  color: gray;
+.card-img-overlay {
+  opacity: 0;
 }
-.indexhead {
-  display: flex;
-  justify-content: center;
-  margin-top: 1rem;
+.card-img-overlay:hover {
+  opacity: 0.2;
+  background-color: white;
 }
-.indexcontent {
-  display: flex;
-  justify-content: space-evenly;
-  flex-wrap: wrap;
+.add-btn {
+  background-color: #fe424d !important;
+  border: none !important;
 }
-.contimg {
-  transition: 0.3s ease;
-  height: 20rem;
-  width: 20rem;
-  border-radius: 0.5rem;
-}
-.contimg:hover {
-  filter: brightness(70%);
-}
-.conttext {
-  text-decoration: none;
-  color: black;
-}
-.conttext b {
-  font-size: 1.2rem;
+.edit-btn {
+  background-color: #fe424d !important;
+  border: none !important;
 }
 footer {
   display: flex;
@@ -78,86 +76,14 @@ footer {
   margin-top: 0.5rem;
   margin-bottom: 1rem;
 }
-.btn {
-  background-color: red;
-  height: 2.5rem;
-  width: 6rem;
-  border-radius: 20rem;
-  border: none;
-  font-weight: 600;
+.show-img {
+  height: 40vh;
+  width: 20rem !important;
 }
-.btn:hover {
-  background-color: rgb(137, 3, 3);
-}
-.newform {
+.btns {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  height: 100vh;
 }
-.newhead {
-  margin-top: 2rem;
-}
-label {
-  font-size: 1.3rem;
-}
-input {
-  width: 50rem;
-  height: 2rem;
-  border: 2px solid black;
-}
-textarea {
-  width: 50rem;
-  height: 4rem;
-  border: 2px solid black;
-}
-.addbtn {
-  display: flex;
-  justify-content: center;
-}
-.editform {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  height: 100vh;
-}
-.detailform {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  height: 100vh;
-}
-.btn-del {
-  background-color: black;
-  color: white;
-  height: 2.5rem;
-  width: 6rem;
-  border-radius: 20rem;
-  border: none;
-  font-weight: 600;
-}
-.btn-del:hover {
-  background-color: grey;
-}
-.btn-edit {
-  background-color: red;
-  height: 2.5rem;
-  width: 6rem;
-  border-radius: 20rem;
-  border: none;
-  font-weight: 600;
-  text-decoration: none;
-  color: black;
-}
-.btn-edit:hover {
-  background-color: rgb(137, 3, 3);
-}
-.edit {
-  display: flex;
-  justify-content: center;
-}
-.detailimg {
-  height: 18rem;
-  width: 20rem;
-  border-radius: 0.5rem;
+#map {
+  height: 400px;
+  width: 80vh;
 }
